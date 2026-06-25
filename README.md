@@ -71,4 +71,3 @@ Dynamic Programming is the preferred choice when obtaining the optimal solution 
 **Course:** CSC-301 Algorithm Analysis and Design
 **Academic Year:** 2025/2026 
 
-إذا تبين README احترافي أكثر مع إيموجيز وصور ورسوم ونتائج الأداء بطريقة مشاريع GitHub القوية، أقدر أجهزه لك بصيغة جاهزة للنسخ مباشرة.
