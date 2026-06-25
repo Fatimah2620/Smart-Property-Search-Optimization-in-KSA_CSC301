@@ -1,4 +1,3 @@
-ممكن تحطين في GitHub README شيء مثل هذا
 # Smart Property Search Optimization in KSA
 
 ## Overview
